@@ -13,13 +13,13 @@
         "name": "Comix",
         "packageName": "eu.kanade.tachiyomi.extension.en.comix",
         "resources": {
-          "apkUrl": "https://github.com/Akariusedyeet/extensions/releases/download/5ce0236/tachiyomi-en.comix-v1.6.78.apk",
+          "apkUrl": "https://github.com/Akariusedyeet/extensions/releases/download/1d5db27/tachiyomi-en.comix-v1.6.79.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Akariusedyeet/extensions-source@main/src/en/comix/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/Akariusedyeet/extensions/releases/download/5ce0236/tachiyomi-en.comix-v1.6.78.jar"
+          "jarUrl": "https://github.com/Akariusedyeet/extensions/releases/download/1d5db27/tachiyomi-en.comix-v1.6.79.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106078",
-        "versionName": "1.6.78",
+        "versionCode": "106079",
+        "versionName": "1.6.79",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
