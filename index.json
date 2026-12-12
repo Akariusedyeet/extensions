@@ -1,1 +1,40 @@
-{"extensionList":{"extensions":[]}}
+{
+  "name": "Keiyoushi",
+  "badgeLabel": "KEI",
+  "signingKey": "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2",
+  "contact": {
+    "website": "https://keiyoushi.github.io",
+    "discord": "https://discord.gg/3FbCpdKbdY"
+  },
+  "iconUrl": "https://keiyoushi.github.io/android-chrome-192x192.png",
+  "extensionList": {
+    "extensions": [
+      {
+        "name": "Comix",
+        "packageName": "eu.kanade.tachiyomi.extension.en.comix",
+        "resources": {
+          "apkUrl": "https://github.com/Akariusedyeet/extensions/releases/download/e5b6f89/tachiyomi-en.comix-v1.6.71.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/Akariusedyeet/extensions-source@main/src/en/comix/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/Akariusedyeet/extensions/releases/download/e5b6f89/tachiyomi-en.comix-v1.6.71.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106071",
+        "versionName": "1.6.71",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7537715367149829912",
+            "name": "Comix",
+            "language": "en",
+            "homeUrl": "https://comix.li",
+            "mirrorUrls": [
+              "https://comix.li",
+              "https://comix.ws",
+              "https://comix.st"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
