@@ -5,3 +5,6 @@ Published manga extension repository built from [`Akariusedyeet/extensions-sourc
 ## Repo URLs
 - **Raw GitHub**: `https://raw.githubusercontent.com/Akariusedyeet/extensions/repo/index.json` (or `index.pb`)
 - **jsDelivr**: `https://cdn.jsdelivr.net/gh/Akariusedyeet/extensions@repo/index.json` (or `index.pb`)
+
+## You realistically shouldn't use it outside of Dantotsu and Dartotsu, unless some other app I don't know of supports exttracker.
+## While this will work with other apps but you'd just be better off using yuzono.
